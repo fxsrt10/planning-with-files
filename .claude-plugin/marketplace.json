@@ -1,15 +1,15 @@
 {
   "name": "planning-with-files",
-  "description": "Marketplace for the planning-with-files plugin: persistent Manus-style markdown planning for AI coding agents, with session recovery, plan attestation, and an opt-in completion gate.",
+  "description": "Marketplace for the planning-with-files plugin (English-only fork): persistent Manus-style markdown planning for AI coding agents, with session recovery, plan attestation, and an opt-in completion gate.",
   "owner": {
-    "name": "Ahmad Othman Ammar Adi",
-    "url": "https://github.com/OthmanAdi"
+    "name": "fxsrt10",
+    "url": "https://github.com/fxsrt10"
   },
   "plugins": [
     {
       "name": "planning-with-files",
       "source": "./",
-      "description": "Persistent file-based planning for AI coding agents. Crash-proof markdown plans that survive context loss, /clear, and crashes, with an opt-in completion gate and multi-agent shared state on disk. Manus-style, installs across 60+ agents via the SKILL.md standard.",
+      "description": "Persistent file-based planning for AI coding agents. Crash-proof markdown plans (task_plan.md, findings.md, progress.md) that survive context loss and /clear, with an opt-in completion gate and multi-agent shared state. Manus-style. English only \u2014 language variants stripped to cut always-on token cost.",
       "version": "3.10.0"
     }
   ]

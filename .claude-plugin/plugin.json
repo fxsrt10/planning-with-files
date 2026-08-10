@@ -1,12 +1,12 @@
 {
   "name": "planning-with-files",
   "version": "3.10.0",
-  "description": "Persistent file-based planning for AI coding agents. Crash-proof markdown plans (task_plan.md, findings.md, progress.md) that survive context loss and /clear, with an opt-in completion gate and multi-agent shared state. Manus-style. Works with Claude Code, Codex CLI, Cursor, Kiro, OpenCode and 60+ agents via the SKILL.md standard. Includes Arabic, German, Spanish, and Chinese (Simplified and Traditional).",
+  "description": "Persistent file-based planning for AI coding agents. Crash-proof markdown plans (task_plan.md, findings.md, progress.md) that survive context loss and /clear, with an opt-in completion gate and multi-agent shared state. Manus-style. English only \u2014 language variants stripped to cut always-on token cost.",
   "author": {
     "name": "OthmanAdi",
     "url": "https://github.com/OthmanAdi"
   },
-  "repository": "https://github.com/OthmanAdi/planning-with-files",
+  "repository": "https://github.com/fxsrt10/planning-with-files",
   "license": "MIT",
   "keywords": [
     "planning",
@@ -34,14 +34,6 @@
     "continue",
     "hermes",
     "multi-ide",
-    "agent-skills",
-    "arabic",
-    "german",
-    "spanish",
-    "chinese",
-    "simplified-chinese",
-    "traditional-chinese",
-    "internationalization",
-    "i18n"
+    "agent-skills"
   ]
 }
